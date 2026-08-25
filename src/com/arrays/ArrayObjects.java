@@ -6,7 +6,7 @@ int age;
 String name;
 int marks;
 }
-
+//Git practice
 public class ArrayObjects {
 	
 	
